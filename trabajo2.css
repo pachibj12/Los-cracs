@@ -1,0 +1,14 @@
+input{
+    font-size: 50px;
+
+}
+.formulario{
+    font-size: medium;
+    width: 600px;
+    padding: 30px;
+    border: 1px solid;
+    border-radius: 10px;
+    box-shadow: 1 0 10px rgba(1, 21, 57, 0.1);
+    background-color: palevioletred;
+    
+}

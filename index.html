@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TralaleloTralala</title>
+    <link rel="stylesheet" href="trabajo.css">
+</head>
+margin: 0;
+<body> 
+    <style>body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Contenedor de la barra */
+    .navbar {
+      display: flex;
+      justify-content: space-between; /* Espaciado entre logo y links */
+      align-items: center; /* Centrar verticalmente */
+      padding: 10px 20px;
+      background-color: #333;
+      color: white;
+    }
+
+    /* Logo */
+    .navbar .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Links */
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      margin-left: 20px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #ff9800;
+    }
+
+</style>
+    <div class="navbar">
+      <div class="logo">TralaleloTralala</div>
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="../sobre_mi.html">Sobre mí</a></li>
+        <li><a href="../contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+
+    <h1>Funciones en JavaScript</h1>
+    <p>Una función es un bloque de código diseñado para realizar una tarea específica. En JavaScript, las funciones son objetos de primera clase, lo que significa que pueden ser asignadas a variables, pasadas como argumentos a otras funciones y devueltas desde otras funciones.</p>
+
+    <h2>Definición de una función</h2>
+    <p>Las funciones se definen utilizando la palabra clave <code>function</code>, seguida del nombre de la función, paréntesis y llaves. Aquí hay un ejemplo básico:</p>
+    <pre><code>function saludar() {
+  console.log("¡Hola, mundo!");
+}
